@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+</head>
+<body>
+
+    <div id="principal">
+        <video  id="video1" src="Video1.mp4" autoplay muted></video>
+        <video id="video2" src="Video2.mp4" muted></video>
+        <div id="registro">
+            <h3>REGISTRARSE</h3>
+             <audio controls loop>
+                <source src="Mi Fantasía - Los Tigres Del norte.mp3" type="audio/mpeg" >
+            </audio><br>
+            <form id="formulario" action="#">
+                SEXO:<br><br>
+                <div class="sexo">
+                    <input type="radio" id="hombre" name="sexo" value="Hombre" required>
+                    <label for="hombre">Hombre</label>
+                    <input type="radio" id="mujer" name="sexo" value="Mujer" required>
+                    <label for="mujer">Mujer</label>
+                </div><br><br><br>
+                NOMBRE: <br><br>
+                <input id="nombre" type="text" placeholder="INGRESE NOMBRES" required><br><br>
+                APELLIDOS:<br><br>
+                <input type="text" placeholder="INGRESE APELLIDOS" required><br><br>
+                CORREO ELECTRONICO: <br><br>
+                <input type="email" placeholder="INGRESE CORREO ELECTRONICO" required><br><br>
+                TIPO DE DOCUMENTO:<br><br>
+                <input type="text" id="documento" list="listaDoc" placeholder="SELECCIONE UNA OPCION:" required>
+                <datalist id="listaDoc">
+                    <option label="Tarjeta de identidad" value="Tarjeta de identidad">
+                    <option label="Cedula" value="Cedula">
+                    <option label="Permiso Temporal" value="Permiso Temporal">
+                </datalist><br><br>
+                NUMERO DE DOCUMENTO:<br><br>
+                <input type="number" id="numdoc" placeholder="INGRESE NUMERO DE DOCUMENTO " required><br><br>
+                CIUDAD DE EXPEDICION:<br><br>
+                <input type="text" placeholder="SELECCIONE UNA OPCION: " id="ciudad" list="listaCiudades" required>
+                <datalist id="listaCiudades">
+                    <option value="">-- Selecciona una ciudad --</option>
+                    <option label="Bogotá" value="Bogotá"></option>
+                    <option label="Medellín" value="Medellín"></option>
+                    <option label="Cali" value="Cali"></option>
+                    <option label="Barranquilla" value="Barranquilla"></option>
+                    <option label="Cartagena" value="Cartagena"></option>
+                    <option label="Cúcuta" value="Cúcuta"></option>
+                    <option label="Bucaramanga" value="Bucaramanga"></option>
+                    <option label="Pereira" value="Pereira"></option>
+                    <option label="Manizales" value="Manizales"></option>
+                    <option label="Santa Marta" value="Santa Marta"></option>
+                    <option label="Ibagué" value="Ibagué"></option>
+                    <option label="Pasto" value="Pasto"></option>
+                    <option label="Neiva" value="Neiva"></option>
+                    <option label="Villavicencio" value="Villavicencio"></option>
+                    <option label="Montería" value="Montería"></option>
+                    <option label="Sincelejo" value="Sincelejo"></option>
+                    <option label="Popayán" value="Popayán"></option>
+                    <option label="Armenia" value="Armenia"></option>
+                    <option label="Valledupar" value="Valledupar"></option>
+                    <option label="Tunja" value="Tunja"></option>
+                    <option label="Riohacha" value="Riohacha"></option>
+                    <option label="Quibdó" value="Quibdó"></option>
+                    <option label="Florencia" value="Florencia"></option>
+                    <option label="Yopal" value="Yopal"></option>
+                    <option label="Mocoa" value="Mocoa"></option>
+                    <option label="Leticia" value="Leticia"></option>
+                    <option label="Arauca" value="Arauca"></option>
+                    <option label="Mitú" value="Mitú"></option>
+                    <option label="San José del Guaviare" value="San José del Guaviare"></option>
+                    <option label="Puerto Carreño" value="Puerto Carreño"></option>
+                </datalist><br><br>
+                TELEFONO:<br><br>
+                <input type="number" id="telefono" placeholder="INGRESE TELEFONO" required><br><br>
+                DIRECCION:<br><br>
+                <input type="text" id="direccion" placeholder="INGRESE DIRECCION" required maxlength="100"><br><br>
+                CLAVE <br><br>
+                <input type="password" id="clave" name="clave" placeholder="INGRESE LA CLAVE" required><br><br>
+                CONFIRME LA CLAVE<br><br>
+                <input type="password" id="validarClave" name="validarClave" placeholder="CONFIRME LA CLAVE" required><br><br>
+                TIPO DE ACCION:<br><br>
+                <div class="tipo_accion">
+                    <input type="radio" id="peticion" name="tipo_accion" value="Derecho de Petición" required>
+                    <label for="peticion">Derecho de Petición</label>
+                    <input type="radio" id="queja" name="tipo_accion" value="Queja">
+                    <label for="queja">Queja</label>
+                    <input type="radio" id="reclamo" name="tipo_accion" value="Reclamo">
+                    <label for="reclamo">Reclamo</label>
+                    <input type="radio" id="felicitacion" name="tipo_accion" value="Felicitación">
+                    <label for="felicitacion">Felicitación</label>
+                </div>
+                Certifico que soy mayor de edad
+                <input type="checkbox" id="confirmacion" required><br><br> 
+                MENSAJE<br><br>
+                <textarea id="textarea" rows="5" cols="50" placeholder="ESCRIBA ACA SU MENSAJE"></textarea><br><br>
+                <button type="submit" id="boton">CONFIRMAR ENVIO</button>
+
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
